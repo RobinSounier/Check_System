@@ -10,18 +10,57 @@
     <div class="container">
         <header>
             <div class="header-content">
-                <div>
-                    <div class="title-section">
-                        <h1>
-                            Check System
-                        </h1>
-                        <p class="subtitle">
-                            Monitoring et Administration System
-                        </p>
+                <div class="title-section">
+                    <h1>
+                        Check System
+                    </h1>
+                    <p class="subtitle">
+                        Monitoring et Administration System
+                    </p>
+                </div>
+                <div class="quick-stats" id="quickStats">
+                    <div class="stat-item">
+                        <span class="stat-icon">
+                            ⚙️​
+                        </span>
+                        <span class="stat-value" id="cpuQuick">
+                            --
+                        </span>
+                        <span class="stat-label">
+                            CPU
+                        </span>
+                        
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-icon">
+                            🧠​
+                        </span>
+                        <span class="stat-value" id="ramQuick">
+                            --
+                        </span>
+                        <span class="stat-label">
+                            RAM
+                        </span>
+                        
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-icon">
+                            💾​
+                        </span>
+                        <span class="stat-value" id="diskQuick">
+                            --
+                        </span>
+                        <span class="stat-label">
+                            DISK
+                        </span>
+                        
                     </div>
                 </div>
             </div>
         </header>
     </div>
+
+
+    <script src="{{url_for('static', filename='js/app.js')}}"></script>
 </body>
 </html>
