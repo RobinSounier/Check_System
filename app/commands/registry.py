@@ -10,7 +10,7 @@ from .monitoring import (
 )
 
 from .network import network_command, ping_command, ports_command
-from .process import kill_command, processes_command, services_command
+from .process import kill_command, process_command, services_command
 
 
 STATIC_COMMAND = {
@@ -18,7 +18,7 @@ STATIC_COMMAND = {
     "ram": ram_command,
     "espace": disk_space_command,
     "uptime": uptime_command,
-    "processus": processes_command,
+    "processus": process_command,
     "network": network_command,
     "temp": temperature_command,
     "users": users_command,
