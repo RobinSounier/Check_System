@@ -21,7 +21,7 @@
                 <div class="quick-stats" id="quickStats">
                     <div class="stat-item">
                         <span class="stat-icon">
-                            ⚙️​
+                            ⚙️
                         </span>
                         <span class="stat-value" id="cpuQuick">
                             --
@@ -58,9 +58,23 @@
                 </div>
             </div>
         </header>
+
+        <div class="view-toggle">
+            <button class="toggle-btn active" onclick="switchView('commands')" id="btnCommands">⌨️ Commandes</button>
+            <button class="toggle-btn" onclick="switchView('live')" id="btnLive">📊 Monitoring Live</button>
+        </div>
+
+        <div id="liveView" style="display: none">
+            <h2>Live</h2>
+        </div>
+
+        <div id="commandsView">
+            <h2>Commande</h2>
+        </div>
     </div>
 
 
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <script src="{{url_for('static', filename='js/app.js')}}"></script>
 </body>
 </html>
